@@ -28,7 +28,7 @@ Libri storici
 
 [1Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-11-1Re) (1Re), 22 cap.
     
-[Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-12-2Re) 2 (2Re), 25 cap.
+[2Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-12-2Re) 2 (2Re), 25 cap.
     
 [1Cronache](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-13-1Cronache) (1 Cr), 29 cap.
  
