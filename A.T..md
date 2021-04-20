@@ -4,11 +4,15 @@ Antico Testamento
 
 Pentateuco
 
-    [Genesi]() (Gn), 50 capitoli
-    Esodo (Es), 40 cap.
-    Levitico (Lv), 27 cap.
-    Numeri (Nm), 36 cap.
-    Deuteronomio (Dt), 34 cap.
+[Genesi](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-01-Genesi) (Gn), 50 capitoli
+
+[Esodo](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-02-Esodo) (Es), 40 cap.
+
+[Levitico](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-03-Levitico) (Lv), 27 cap.
+
+[Numeri](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-04-Numeri) (Nm), 36 cap.
+
+[Deuteronomio](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-05-Deuteronomio) (Dt), 34 cap.
 
 Libri storici
 
