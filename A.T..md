@@ -28,16 +28,18 @@ Libri storici
 
 [1Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-11-1Re) (1Re), 22 cap.
     
-Re 2 (2Re), 25 cap.
-    Cronache 1 (1 Cr), 29 cap.
-    Cronache 2 (2 Cr) 36 cap.
-    Esdra (Esd), 10 cap.
-    Neemia (Ne), 13 cap.
-    Tobia (Tb), 14 cap.
-    Giuditta (Gdt), 16 cap.
-    Ester (Est), 10 cap.
-    Maccabei 1 (1Mac), 16 cap.
-    Maccabei 2 (2Mac), 15 cap.
+[Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-12-2Re) 2 (2Re), 25 cap.
+    
+[1Cronache](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-13-1Cronache) (1 Cr), 29 cap.
+ 
+[2Cronache](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-14-2Cronache) (2 Cr) 36 cap.
+
+[Esdra](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-15-Esdra) (Esd), 10 cap.
+
+[Neemia](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-16-Neemia) (Ne), 13 cap.
+
+[Ester](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-17-Ester) (Est), 10 cap.
+    
 
 Libri Poetici
 
