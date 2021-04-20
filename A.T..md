@@ -16,12 +16,17 @@ Pentateuco
 
 Libri storici
 
-    Giosuè (Gs), 24 cap.
-    Giudici (Gdc), 21 cap.
-    Rut (Rt), 4 cap.
-    Samuele 1 (1Sam), 31 cap.
-    Samuele 2 (2 Sam), 24 cap.
-    Re 1 (1Re), 22 cap.
+[Giosuè](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-06-Giosu) (Gs), 24 cap.
+
+[Giudici](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-07-Giudici) (Gdc), 21 cap.
+
+[Rut](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-08-Rut) (Rt), 4 cap.
+
+[1Samuele](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-09-1Samuele) (1Sam), 31 cap.
+
+[2Samuele](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-10-2Samuele) (2 Sam), 24 cap.
+
+[1Re](https://github.com/Davines2020/B_BOOK/wiki/-A.T.-11-1Re) (1Re), 22 cap.
     Re 2 (2Re), 25 cap.
     Cronache 1 (1 Cr), 29 cap.
     Cronache 2 (2 Cr) 36 cap.
